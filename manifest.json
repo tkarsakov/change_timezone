@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "Change Timezone",
+  "version": "1.0",
+
+  "description": "Changes timezone for a page it's activated on",
+
+  "icons": {
+    "48": "icons/clock-48.png"
+  },
+
+  "content_scripts": [
+    {
+      "js": ["change_timezone.js"]
+    }
+  ]
+}
